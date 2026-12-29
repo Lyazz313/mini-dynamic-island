@@ -69,4 +69,4 @@ x86_64-w64-mingw32-gcc -Os -s -municode -mwindows src/pulau.c -o bin/Pulau.exe -
 
 ## Lisensi
 
-Belum dipilih. Tambahkan file `LICENSE` sebelum dipublikasikan (misalnya MIT).
+MIT
